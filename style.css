@@ -1,0 +1,25 @@
+body {
+  font-family: Arial;
+  text-align: center;
+}
+
+#movies {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.movie {
+  cursor: pointer;
+  width: 150px;
+}
+
+.movie img {
+  width: 100%;
+}
+
+#movieDetails {
+  margin-top: 30px;
+}
